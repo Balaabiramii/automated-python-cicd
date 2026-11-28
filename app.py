@@ -52,6 +52,8 @@ def create_app() -> Flask:
 
         return jsonify(result=result), 200
 
+    
+
     return app
 
 
